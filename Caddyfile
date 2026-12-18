@@ -1,0 +1,25 @@
+{
+	# Serve h1/h2 only; see Caddyfile.common for why HTTP/3 (alt-svc h3) is
+	# turned off in this deployment topology.
+	servers {
+		protocols h1 h2
+	}
+}
+
+import Caddyfile.common
+
+# Explicit HTTP listener: exposes a cheap health endpoint, then redirects.
+http://{$DOMAIN:localhost} {
+	handle /healthz {
+		respond "ok" 200
+	}
+	handle {
+		redir https://{host}{uri} permanent
+	}
+}
+
+# HTTPS site. Caddy obtains a public certificate for DOMAIN; no certificate is
+# requested by this repository during validation.
+{$DOMAIN:localhost} {
+	import jam_site
+}

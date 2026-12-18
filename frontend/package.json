@@ -1,0 +1,40 @@
+{
+  "name": "jam-life-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "css:metrics": "node scripts/css-metrics.mjs",
+    "test": "node --loader ./tests/ts-loader.mjs --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.4",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.453.0",
+    "next": "^15.0.0",
+    "radix-ui": "^1.8.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.17.6",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^15.5.29",
+    "eslint-plugin-react": "^7.35.3",
+    "postcss": "^8.0.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "5.8.2"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "8.5.32"
+    }
+  }
+}

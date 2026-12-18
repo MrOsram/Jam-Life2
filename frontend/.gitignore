@@ -1,0 +1,23 @@
+# Temp browser profiles
+.tmp-jam-chrome/
+.tmp-final-menu-chrome/
+
+# Env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# Build output
+.next/
+out/
+build/
+dist/
+
+# Dependencies
+node_modules/
+
+# OS
+.DS_Store

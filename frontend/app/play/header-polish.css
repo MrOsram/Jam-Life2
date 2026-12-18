@@ -1,0 +1,10 @@
+.local-play .jp-top>button:is(.market-open,.market-bag){min-height:42px;border:1px solid #ffffff35;border-radius:14px;background:#ffffff16;padding-inline:12px;transition:background-color .15s ease,border-color .15s ease,transform .15s ease}
+.local-play .jp-top>button:is(.market-open,.market-bag):hover{background:#ffffff26;border-color:#ffffff60}
+.local-play .jp-top>button:is(.market-open,.market-bag):active{transform:translateY(1px);background:#ffffff30}
+.local-play .jp-top>button.market-open{padding-inline:10px 13px}
+.local-play .jp-top>button.market-bag{justify-self:end}
+.local-play .jp-top :is(a,button):focus-visible{outline:3px solid #ffe08a;outline-offset:3px;background:#ffffff2e}
+.local-play .jp-top strong{user-select:none}
+@media(max-width:359px){.local-play .jp-top>button:is(.market-open,.market-bag){padding-inline:9px}}
+@media(forced-colors:active){.local-play .jp-top{border-bottom:1px solid CanvasText}.local-play .jp-top :is(a,button):focus-visible{outline:3px solid Highlight}}
+@media(prefers-reduced-motion:reduce){.local-play .jp-top>button:is(.market-open,.market-bag){transition:none}}
