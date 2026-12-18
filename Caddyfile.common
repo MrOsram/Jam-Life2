@@ -1,0 +1,41 @@
+(jam_site) {
+	encode zstd gzip
+	# NOTE: HTTP/3 is disabled in the global `servers { protocols h1 h2 }`
+	# block of each entrypoint Caddyfile. Caddy otherwise advertises
+	# `alt-svc: h3=":443"; ma=2592000`, and Chrome then sends chunk/CSS/
+	# manifest requests over QUIC on UDP/443. UDP forwarding is not reliable in
+	# the Docker topology used here (nothing reaches Caddy's UDP socket), so
+	# those requests fail with net::ERR_FAILED / ERR_CONNECTION_REFUSED and the
+	# page loads unstyled. HTTP/2 over TCP is the supported transport.
+	request_body {
+		max_size 20MB
+	}
+
+	# Admin and Django static go straight to the backend. API traffic goes
+	# through Next.js so its proxy can restore Django's trailing slash without
+	# turning POST redirects into GETs. Media is served from the shared volume.
+	@backend path /admin/* /static/*
+	handle @backend {
+		reverse_proxy backend:8000
+	}
+	handle /media/* {
+		root * /srv
+		file_server
+	}
+	handle {
+		reverse_proxy frontend:3000
+	}
+
+	header {
+		X-Content-Type-Options nosniff
+		X-Frame-Options SAMEORIGIN
+		Referrer-Policy strict-origin-when-cross-origin
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		-Server
+	}
+
+	log {
+		output stdout
+		format console
+	}
+}

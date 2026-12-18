@@ -1,0 +1,22 @@
+{
+	local_certs
+	auto_https disable_redirects
+	# h1/h2 only: UDP/443 is not forwarded to the container, so advertising
+	# HTTP/3 makes browsers fail asset requests. See Caddyfile.common.
+	servers {
+		protocols h1 h2
+	}
+}
+
+import Caddyfile.common
+
+http://localhost {
+	handle /healthz {
+		respond "ok" 200
+	}
+}
+
+https://localhost {
+	tls internal
+	import jam_site
+}

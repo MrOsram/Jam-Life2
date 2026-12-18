@@ -1,0 +1,12 @@
+.chop-page{max-width:920px;margin:0 auto;padding:24px 24px 96px;color:#17363b}
+.chop-top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.chop-top span{font-size:14px;color:#526c70}.chop-top h1{font-size:28px;line-height:1.4;margin:4px 0 0;font-weight:800}
+.chop-back{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border:1px solid #90a2a5;border-radius:10px;color:#174f5d;font-weight:700;background:#fff;white-space:nowrap}
+.chop-back:hover{background:#edf4f4}.chop-back:focus-visible{outline:3px solid #266d81;outline-offset:3px}
+.chop-intro,.chop-privacy{line-height:1.8;color:#3a575c;font-size:15px;margin:14px 0}.chop-privacy{max-width:680px}
+.chop-frame{display:block;margin:16px auto 0;width:min(100%,560px);height:min(74dvh,740px);min-height:480px;border:1px solid #90a2a5;border-radius:12px;background:#0c1722;overflow:hidden}
+@media(max-width:600px){.chop-page{padding:16px 16px 100px}.chop-top h1{font-size:24px}.chop-back{padding-inline:10px;font-size:14px}.chop-frame{height:64dvh;min-height:450px}.chop-intro,.chop-privacy{font-size:14px}}
+.chop-wallet{max-width:560px;margin:20px auto 0;padding:20px;border:1px solid #b2b0a9;border-radius:12px;background:#f4f7f6;color:#17363b}
+.chop-wallet-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}.chop-wallet-heading h2{font-size:18px;line-height:1.5;margin:0}.chop-wallet-heading span{font-size:14px;color:#47636a}
+.chop-wallet p{font-size:14px;line-height:1.8;margin:12px 0 0}.chop-wallet a{color:#165a6c;text-decoration:underline;text-underline-offset:3px;font-weight:700}.chop-wallet a:focus-visible,.chop-wallet button:focus-visible{outline:3px solid #266d81;outline-offset:3px}
+.chop-wallet-values{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.chop-wallet-values span{background:#fff;border:1px solid #d9c4ae;border-radius:8px;padding:8px 12px;font-size:14px}.chop-wallet-values strong{font-size:18px;color:#174f5d}.chop-wallet .chop-wallet-note{color:#455f65;border-top:1px solid #d3deda;padding-top:12px;margin-top:14px}.chop-wallet-error{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.chop-wallet-error button{min-height:44px;margin-top:8px;padding:8px 12px;border:1px solid #266d81;border-radius:8px;background:white;color:#174f5d;font:inherit;cursor:pointer}

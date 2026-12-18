@@ -1,0 +1,132 @@
+# =========================
+# OS files
+# =========================
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# =========================
+# IDE / editor files
+# =========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# =========================
+# Environment / secrets (local only, never commit)
+# =========================
+# Ignore every local env file; keep the checked-in *.example templates.
+.env
+.env.*
+!.env.example
+
+# TLS certificates/keys referenced by docker-compose.prod.yml (DEC-07).
+infra/certs/
+
+# =========================
+# Dependencies
+# =========================
+node_modules/
+.pnp
+.pnp.js
+.venv/
+
+# =========================
+# Python build artifacts
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.installed.cfg
+pip-log.txt
+pip-wheel-metadata/
+
+# =========================
+# Django runtime artifacts
+# =========================
+# collectstatic output and user-uploaded media (local or Docker volumes).
+backend/staticfiles/
+backend/media/
+backend/mediafiles/
+# SQLite database created by jam.settings.test.
+*.sqlite3
+
+# =========================
+# Python test / coverage output
+# =========================
+.pytest_cache/
+.coverage
+.coverage.*
+coverage/
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# Next.js / frontend build output
+# =========================
+.next/
+out/
+*.tsbuildinfo
+.eslintcache
+
+# =========================
+# Package manager logs
+# =========================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Local-only Docker Compose overrides
+# =========================
+docker-compose.override.yml
+*.bak
+tmp-next-check/
+
+# =========================
+# Local visual-testing browser profiles
+# =========================
+.tmp-jam-chrome/
+.tmp-final-menu-chrome/
+
+# =========================
+# Local database backups (may contain user data; never commit)
+# =========================
+backups/
+
+# The project root itself (formerly the jam/ snapshot folder).
+
+# =========================
+# Local/generated visual QA artifacts
+# =========================
+# Screenshots and capture reports are regenerated locally (see
+# visual-qa/buildings/capture.cjs). Canonical project knowledge lives in docs/
+# and stays version-controlled; docs/ must not be ignored.
+visual-qa/
+/.pages/

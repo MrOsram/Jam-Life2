@@ -1,0 +1,49 @@
+/* Visual audit refinements for the marketplace, JamPlay entry and profile. */
+.market-game{min-height:112px;gap:20px;padding:16px 24px;border:1px solid #ffffff24;box-shadow:0 8px 24px #31185520;transition:transform .16s ease,box-shadow .16s ease}
+.market-game:hover{transform:translateY(-2px);box-shadow:0 12px 28px #31185530}
+.market-game:focus-visible{outline:3px solid #7551c6;outline-offset:3px}
+.market-game b{min-height:48px;align-items:center;justify-content:center;padding:10px 20px}
+.mk-search .m-search-head{background:linear-gradient(115deg,#f0f5f2,#e6f1ec)}
+.mk-search .m-search-box{border-radius:14px}
+.mk-search .m-filterbar{border-radius:14px;padding:8px 12px}
+.mk-search .m-quick-filters .chip{min-height:44px}
+.app-profile{max-width:1240px}
+.app-profile-title{margin-bottom:var(--space-4)}
+.app-profile-account{min-height:104px;padding:20px 24px}
+.app-profile-grid{gap:16px}
+.app-profile-grid>.app-card{padding:24px}
+.app-link-grid{gap:10px}
+.app-link-grid>a{min-height:112px;padding:16px;border-radius:12px;transition:border-color .15s,background-color .15s,transform .15s}
+.app-link-grid>a:hover{transform:translateY(-1px)}
+.app-theme-toggle{min-height:56px}
+.app-profile-grid>.app-card[aria-labelledby="theme-title"]{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.app-profile-grid>.app-card[aria-labelledby="theme-title"] .app-card-head{margin:0;flex:none}
+.app-profile-grid>.app-card[aria-labelledby="theme-title"] .app-theme-toggle{width:auto;min-width:min(100%,340px);justify-content:flex-start}
+.app-profile a:focus-visible,.app-profile button:focus-visible{outline:3px solid var(--brand-400);outline-offset:3px;border-radius:10px}
+@media(max-width:760px){
+ .market-game{min-height:112px;grid-template-columns:64px minmax(0,1fr);padding:14px;gap:8px 12px;border-radius:16px}
+ .market-game img{width:64px;grid-row:span 2}
+ .market-game strong{font-size:18px}
+ .market-game span{font-size:13px;line-height:1.55}
+ .market-game b{min-height:44px;border-radius:12px}
+ .mk-search .m-search-head{padding:16px 16px 34px;border-radius:18px}
+ .mk-search .m-search-wrap{margin:-24px 8px 16px}
+ .mk-search .m-search-box{height:50px}
+ .mk-search .m-filterbar{gap:8px;padding:8px;border-radius:12px}
+ .mk-search .m-quick-filters{padding-bottom:4px;scrollbar-width:none}
+ .mk-search .m-quick-filters::-webkit-scrollbar{display:none}
+ .mk-search .m-quick-filters .chip{min-height:44px}
+ .app-profile-title{margin-bottom:var(--space-5)}
+ .app-profile-account{min-height:112px;padding:18px;gap:12px}
+ .app-profile-account .grow{flex:1 1 180px}
+ .app-profile-account .btn{min-width:58px;min-height:44px;justify-content:center}
+ .app-profile-grid{gap:14px}
+ .app-profile-grid>.app-card{padding:20px}
+ .app-link-grid{gap:8px}
+ .app-link-grid>a{min-height:104px;padding:14px;border-radius:12px}
+ .app-profile-grid>.app-card[aria-labelledby="theme-title"]{display:block}
+ .app-profile-grid>.app-card[aria-labelledby="theme-title"] .app-card-head{margin-bottom:var(--space-3)}
+ .app-profile-grid>.app-card[aria-labelledby="theme-title"] .app-theme-toggle{width:100%;min-width:0}
+}
+@media(max-width:360px){.app-link-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.app-link-grid>a{padding:12px;min-height:100px}}
+@media(prefers-reduced-motion:reduce){.market-game,.app-link-grid>a{transition:none}.market-game:hover,.app-link-grid>a:hover{transform:none}}
